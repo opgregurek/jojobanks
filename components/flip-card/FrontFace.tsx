@@ -78,20 +78,7 @@ export default function FrontFace({ onFlip }: FrontFaceProps) {
         </div>
 
         <div className="landing-projects-frame">
-          <div className="front-top-bar">
-            <button
-              className="front-arrow-btn"
-              onClick={onFlip}
-              aria-label="Open about page"
-            >
-              ↗
-            </button>
-          </div>
 
-          <p className="front-intro-copy">
-            <span className="gap" />Jojo Banks (Josephine Nguyen) is a multidisciplinary digital designer based in Tokyo.
-            This is a showcase of her work and style spanning several years in the creative space.
-          </p>
 
           <div
             className="project-strip"

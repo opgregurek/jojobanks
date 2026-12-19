@@ -148,7 +148,6 @@
   inset: 0;
   height: 100%;
   z-index: 2;
-  border: 6px solid #232323;
   box-sizing: border-box;
   display: flex;
   align-items: stretch;
@@ -347,7 +346,7 @@
 
 .projects-page {
   min-height: 100vh;
-  background: #efefe9;
+  background: #131313;
   padding: 40px 48px;
 }
 
